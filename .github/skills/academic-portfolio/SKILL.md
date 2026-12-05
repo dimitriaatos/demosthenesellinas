@@ -1,0 +1,37 @@
+---
+name: academic-portfolio
+description: "Use when editing, extending, or reviewing this static academic portfolio, including its biography, research, teaching, publications, contact details, navigation, or visual styling."
+---
+
+# Academic Portfolio
+
+Make focused changes to the portfolio while keeping it easy to edit and serve
+as static files.
+
+## Workflow
+
+1. Before any request involving page content, inspect `content.md` for changes
+   and treat it as the canonical copy; reconcile it with `index.html` before
+   editing or reviewing the page.
+2. Read `index.html` and `styles.css` before changing the page.
+3. Keep content in semantic HTML and presentation in the existing stylesheet.
+   Mirror `content.md` in `index.html`; do not introduce JavaScript, frameworks,
+   dependencies, or build tooling.
+4. Use only facts supplied by the user. Do not infer or fabricate personal,
+   academic, institutional, or publication details; retain placeholders when
+   information is missing.
+5. When adding or renaming a section, update its `id`, the corresponding
+   navigation link, and any references consistently.
+6. Keep layouts responsive, preserve keyboard-visible focus, and honor reduced
+   motion preferences for any motion that is introduced.
+7. Use relative paths for local files so the site works from a file server.
+8. Verify that navigation targets and local assets resolve. If browser tools
+   are available, preview the page at desktop and narrow viewport widths.
+
+## Content conventions
+
+- Keep the page title, description, visible name, and affiliation consistent
+  with details provided by the user.
+- Use concise, readable copy and descriptive link text.
+- Preserve the existing restrained academic visual style unless the user asks
+  for a redesign.
